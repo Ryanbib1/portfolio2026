@@ -1,0 +1,73 @@
+body, html {
+    height: 100%;
+    margin: 0;
+    font-family: sans-serif; /* Added a fallback font */
+}
+
+/* --- HERO IMAGE SECTION --- */
+.hero-image {
+  /* This adds a dark tint over the image so text pops. 
+     CHANGE "steve.jpeg" TO YOUR OWN IMAGE FILENAME BELOW */
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("ryan.jpg");
+
+  /* Set a specific height */
+  height: 100vh;
+
+  /* Position and center the image to scale nicely on all screens */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+}
+
+/* Place text in the middle of the image */
+.hero-text {
+  text-align: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+}
+
+/* --- LAYOUT & SPACING --- */
+.container-fluid {
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+
+/* Hover Effect for Portfolio Images */
+.hover {
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.hover:hover .img-responsive {
+    opacity: 0.6; /* Fades image slightly on hover */
+}
+
+/* --- COLOR THEMES --- */
+
+/* Black Background Section (.bg-b) */
+.bg-b {
+    background: #2d2d30;
+    color: #bdbdbd;
+}
+.bg-b h3 { color: #fff; }
+.bg-b p { color: #bdbdbd; }
+
+/* White Background Section (.bg-w) */
+/* Fixed the typo here (removed the "=" sign) */
+.bg-w {
+    background: #ffffff;
+    color: #2d2d30;
+}
+.bg-w h3 { color: #2d2d30; }
+.bg-w p { color: #2d2d30; }
+
+/* Center large images if used outside the grid */
+.center-large-image {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
